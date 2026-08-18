@@ -1,3 +1,5 @@
+
+
 # Essential C++
 ## By Stanley Lippman
 ## Exercises Solutions of Essential C++, of which the author is Chester Chen. 
@@ -12,3 +14,5 @@
 - [Chapter 5. Object-Oriented Programming](Chapter 5. Object-Oriented Programming)
 - [Chapter 6. Programming With Templates](Chapter 6. Programming With Templates)
 - [Chapter 7. Exception Handling](Chapter 7. Exception Handling)
+
+Numbered `.cpp` files in each chapter folder correspond to the exercise numbers (for example, `1.1.cpp`).
